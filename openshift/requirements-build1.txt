@@ -4,3 +4,4 @@
 #
 #    pip-compile --allow-unsafe --output-file=./requirements-build1.txt --strip-extras ./requirements-build1.in
 #
+setuptools-scm==7.1.0

@@ -43,7 +43,7 @@ semver==3.0.4
     # via
     #   -r requirements-build.in
     #   changelog-chug
-#setuptools-scm==9.2.2
+setuptools-scm==9.2.2
     # via hatch-vcs
 trove-classifiers==2025.11.14.15
     # via
